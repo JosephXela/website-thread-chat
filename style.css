@@ -1,0 +1,3215 @@
+:root {
+    --color-primary: rgb(36,201,29);
+    --color-primary-dark: rgb(34, 179, 36);
+
+    --color-danger: rgb(221, 4, 38);
+    --color-danger-dark: rgb(180, 3, 30);
+
+    --color-bg-main: rgb(229, 225, 238);
+    --color-bg-soft: #f9f9f9;
+    --color-bg-muted: #ecf0f1;
+
+    --color-text-main: #333;
+    --color-text-soft: #666;
+
+    --color-border: #ccc;
+    --color-border-soft: #ddd;
+
+    --color-chat-other : rgb(0,0,0);
+
+    --shadow-small: 0 3px 5px rgba(0,0,0,0.35);
+}
+
+.poster{
+    width: 80%;
+    text-align: center;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.5);
+    transition: 0.3s;
+    border-radius: 30px;
+    margin: 15px auto;
+    padding: 10px;
+}
+.poster img {
+    max-width: 50%;
+    height: auto;
+    display: inline-block;
+}
+.desktop-only {
+    display: none;
+}
+.mobile-only {
+    display: block;
+}
+.mobile-note {
+    text-align: center;
+    color: var(--color-text-soft);
+    font-size: 14px;
+    margin-top: 20px;
+    padding: 10px;
+    background: #f5f5f5;
+    border-radius: 8px;
+}
+body {
+    margin: 0px auto;
+}
+.bodyHome{
+    background-color: var(--color-bg-main);
+}
+.desktop-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+.desktop-table th {
+    padding: 12px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    text-align: center;
+    border: 1px solid var(--color-border);
+}
+.desktop-table td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-main);
+}
+.table-img {
+    width: 60px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.student-card {
+    background: var(--color-bg-main);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    overflow: hidden;
+    border: 1px solid #e0e0e0;
+    transition: transform 0.3s ease;
+}
+.student-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+.card-header {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background: linear-gradient(135deg, rgb(36, 201, 39, 0.1), rgb(34, 179, 36, 0.05));
+    border-bottom: 1px solid #e0e0e0;
+}
+.student-photo {
+    width: 70px;
+    height: 90px;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+.student-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid var(--color-primary);
+}
+.student-info {
+    flex: 1;
+}
+.student-info h3 {
+    margin: 0 0 5px 0;
+    color: var(--color-text-main);
+    font-size: 18px;
+}
+.student-nrp {
+    margin: 0;
+    color: var(--color-text-soft);
+    font-size: 14px;
+    font-weight: 500;
+}
+.card-details {
+    padding: 15px;
+    background: var(--color-bg-main);
+}
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed var(--color-border-soft);
+}
+.detail-row:last-child {
+    margin-bottom: 0;
+    border-bottom: none;
+}
+.detail-label {
+    font-weight: 600;
+    color: #555;
+    font-size: 14px;
+}
+.detail-value {
+    color: var(--color-text-main);
+    font-size: 14px;
+    text-align: right;
+}
+.card-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 15px;
+    background: var(--color-bg-main);
+}
+.btn-block {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+.btn-action {
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+.btn-edit {
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+}
+.btn-edit:hover {
+    background: var(--color-primary-dark);
+    box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+}
+.btn-delete {
+    background: var(--color-danger);
+    color: var(--color-bg-main);
+}
+.btn-delete:hover {
+    background: var(--color-danger-dark);
+    box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+}
+.btn-insert {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.btn-insert:hover {
+    background: var(--color-primary-dark);
+    box-shadow: 0 4px 8px rgba(36, 201, 39, 0.3);
+    transform: translateY(-2px);
+}
+.page-link {
+    padding: 6px 12px;
+    margin: 0 3px;
+    background: var(--color-bg-muted);
+    color: var(--color-primary);
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid #bdc3c7;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+.page-link:hover {
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+}
+.page-link.active {
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-color: var(--color-primary);
+    font-weight: bold;
+}
+.page-link.disabled {
+    background: #f0f0f0;
+    color: #aaa;
+    border-color: var(--color-border-soft);
+    cursor: not-allowed;
+}
+.perpage-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.perpage-select {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid var(--color-border);
+    font-size: 16px;
+}
+.btn-process {
+    padding: 8px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.btn-process:hover {
+    background: var(--color-primary-dark);
+    box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+}
+.desktop-table {
+    display: none;
+    width: 90%;
+    margin: 20px auto;
+}
+.mobile-cards {
+    display: block;
+    width: 95%;
+    margin: 20px auto;
+}
+.mobile-view {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.student-card {
+    background: var(--color-bg-main);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    overflow: hidden;
+    border: 1px solid #e0e0e0;
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto 20px auto;
+}
+.card-header {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background: linear-gradient(135deg, rgb(36, 201, 39, 0.1), rgb(34, 179, 36, 0.05));
+    border-bottom: 1px solid #e0e0e0;
+}
+.student-photo {
+    width: 70px;
+    height: 90px;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+.student-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid var(--color-primary);
+}
+.student-info h3 {
+    margin: 0 0 5px 0;
+    color: var(--color-text-main);
+    font-size: 18px;
+}
+.student-nrp {
+    margin: 0;
+    color: var(--color-text-soft);
+    font-size: 14px;
+    font-weight: 500;
+}
+.card-details {
+    padding: 15px;
+    background: var(--color-bg-main);
+}
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed var(--color-border-soft);
+}
+.detail-row:last-child {
+    margin-bottom: 0;
+    border-bottom: none;
+}
+.detail-label {
+    font-weight: 600;
+    color: #555;
+    font-size: 14px;
+}
+.detail-value {
+    color: var(--color-text-main);
+    font-size: 14px;
+    text-align: right;
+}
+.card-actions {
+    display: flex;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 15px;
+    background: var(--color-bg-main);
+}
+.btn-block {
+    width: 48%;
+    padding: 10px 5px;
+    font-size: 14px;
+}
+.btn-edit {
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+}
+.btn-delete {
+    background: var(--color-danger);
+    color: var(--color-bg-main);
+}
+.btn-insert {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    text-align: center;
+    font-size: 18px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    max-width: 380px;
+}
+/*===============*/
+/*navigasi*/
+/*===============*/
+.hamburger {
+    font-size: 26px;
+    color: var(--color-bg-main);
+    cursor: pointer;
+    text-align: center;
+}
+.menu {
+    display: none;
+    flex-direction: column;
+    margin-top: 10px;
+    gap: 8px;
+}
+.navbar:hover .hamburger {
+    display: none;
+}
+.navbar:hover .menu {
+    display: flex;
+}
+.navbar {
+    background-color: var(--color-primary);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+}
+.li-navbar {
+    list-style: none;
+    width: 100%;
+}
+.a-navbar {
+    display: block;
+    text-align: center;
+    padding: 14px 0;
+    font-size: 18px;
+    font-weight: 800;
+    color: rgb(235, 235, 235);
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background-color .3s ease;
+}
+.li-navbar:hover .a-navbar {
+    background-color: var(--color-primary-dark);
+}
+/*===============*/
+/*index-login*/
+/*===============*/
+#bodyIndex, #bodyUbahPass {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-bg-main);
+}
+#login, #ubahPass {
+    text-align: center;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 400px;
+    width: 300px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.5);
+    transition: 0.3s;
+    border-radius: 30px;
+}
+#login:hover,
+#ubahPass:hover {
+    box-shadow: 0 9px 12px 0 rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+#headerBlankSpaceLogin h1,
+#headerBlankSpaceUbahPass h1{
+    display: none;
+}
+#formLogin,#formUbahPass {
+    height: 300px;
+    width: 250px;
+    background-color: var(--color-bg-main);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#headerLogin,
+#headerUbahPass {
+    width: 100%;
+    margin-bottom: 40px;
+}
+#headerLogin h1,
+#headerUbahPass h1 {
+    font-family: cursive;
+    color: var(--color-primary);
+    margin-top: 0px;
+    font-size: 30px;
+    margin-bottom: 0px;
+}
+#headerLogin p,
+#headerUbahPass p {
+    color: var(--color-primary);
+    margin-top: 3px;
+    font-size: 15px;
+}
+.controlLogin, .controlUbahPass {
+    width: 160px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 10px
+}
+.controlLogin input,
+.controlUbahPass input {
+    width: 90%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+.controlLogin input:hover,
+.controlUbahPass input:hover {
+    border: 1px solid lightgreen;
+}
+.controlLogin input:focus,
+.controlUbahPass input:focus {
+    outline: none;
+    border: 1px solid var(--color-primary);
+    box-shadow: 0 0 5px rgba(36, 201, 39, 0.7);
+    transition: 0.2s;
+}
+#submitLogin, #submitUbahPass {
+    width: 160px;
+    margin: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+#submitLogin input,
+#submitUbahPass input {
+    width: 100%;
+    padding: 8px;
+    background-color: var(--color-primary-dark);
+    border: none;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    font-size: 16px;
+}
+#submitLogin input:hover,
+#submitUbahPass input:hover {
+    box-shadow: var(--shadow-small);
+}
+/*===============*/
+/*indexMahasiswa*/
+/*===============*/
+#bodyIndexMahasiswa {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-main);
+}
+#indexMahasiswa {
+    text-align: center;
+}
+#headerIndexMahasiswa {
+    text-align: center;
+    margin: 20px;
+}
+#headerIndexMahasiswa h1 {
+    color: var(--color-primary);
+    font-family: cursive;
+}
+#tableIndexMahasiswa {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+#tableIndexMahasiswa table {
+    text-align: center;
+    width: 100%;
+    border-collapse: collapse;
+}
+#tableIndexMahasiswa th {
+    padding: 10px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: 1px solid var(--color-border);
+}
+#tableIndexMahasiswa td {
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-main);
+}
+#tableIndexMahasiswa td a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+#tableIndexMahasiswa .tdDel a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-danger);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+#tableIndexMahasiswa td a:hover {
+    box-shadow: var(--shadow-small);
+}
+#insertIndexMahasiswa a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+#insertIndexMahasiswa a:hover {
+    box-shadow: var(--shadow-small);
+}
+#pageIndexMahasiswa {
+    margin: 20px auto;
+    width: fit-content;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+#pageIndexMahasiswa a {
+    padding: 4px 10px;
+    background: var(--color-bg-muted);
+    color: var(--color-primary);
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid #bdc3c7;
+    transition: 0.2s;
+    font-weight: 500;
+    margin-right: 5px;
+}
+#pageIndexMahasiswa a:hover {
+    box-shadow: var(--shadow-small);
+    font-weight: bold;
+}
+#pageIndexMahasiswa span {
+    margin-right: 5px;
+    font-weight: bold;
+}
+#pageIndexMahasiswa a.disabled {
+    background: #f0f0f0;
+    color: #aaa;
+    border-color: var(--color-border-soft);
+}
+#perPageIndexMahasiswa {
+    margin: 10px auto;
+    width: fit-content;
+    padding: 10px;
+    font-size: 15px;
+}
+#perPageIndexMahasiswa select, #perPageIndexMahasiswa input {
+    padding: 6px 10px;
+    margin-left: 5px;
+    border-radius: 4px;
+    border: 1px solid var(--color-border);
+}
+#perPageIndexMahasiswa select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 4px rgba(36, 201, 39,0.5);
+}
+#perPageIndexMahasiswa input {
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: none;
+    cursor: pointer;
+}
+#perPageIndexMahasiswa input:hover {
+    box-shadow: var(--shadow-small);
+}
+#perPageIndexMahasiswa span {
+    margin-right: 5px;
+    font-weight: bold;
+}
+#insertIndexMahasiswa {
+    width: 100%;
+    max-width: 380px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+}
+/*===============*/
+/*editMahasiswa*/
+/*===============*/
+#bodyEditMahasiswa {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-main);
+}
+#editMahasiswa {
+    text-align: center;
+    height: auto;
+}
+#headerEditMahasiswa h1 {
+    font-family: cursive;
+    color: var(--color-primary);
+}
+#formEditMahasiswa #fotoEditMahasiswa {
+    margin-bottom: 10px;
+}
+#formEditMahasiswa {
+    margin-left: auto;
+    margin-right: auto;
+    width: 350px;
+    padding-top: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.5);
+    transition: 0.3s;
+    border-radius: 30px;
+}
+#formEditMahasiswa .group {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+#formEditMahasiswa .group label {
+    width: 35%;
+    text-align: right;
+    color: var(--color-text-main);
+}
+#formEditMahasiswa .control {
+    width: 65%;
+}
+#formEditMahasiswa .control input {
+    width: 50%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+#formEditMahasiswa input:hover {
+    border: 1px solid lightgreen;
+}
+#formEditMahasiswa input:focus {
+    outline: none;
+    border: 1px solid var(--color-primary);
+    box-shadow: 0 0 5px rgba(36, 201, 39, 0.7);
+    transition: 0.2s;
+}
+#formEditMahasiswa .group .rdbutton {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 65%;
+}
+#submitEditMahasiswa {
+    width: 150px;
+    margin-left: auto;
+    margin-right: auto;
+}
+#submitEditMahasiswa button {
+    width: 100%;
+    padding: 8px;
+    background-color: var(--color-primary-dark);
+    border: none;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    font-size: 16px;
+}
+#submitEditMahasiswa button:hover {
+    box-shadow: var(--shadow-small);
+}
+#indexEditMahasiswa {
+    margin: 20px auto;
+    width: fit-content;
+}
+#indexEditMahasiswa a {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #7f8c8d;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+#indexEditMahasiswa a:hover {
+    background: #636e72;
+    box-shadow: var(--shadow-small);
+}
+/*===============*/
+/*insertMahasiswa*/
+/*===============*/
+#bodyInsertMahasiswa {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-main);
+}
+#insertMahasiswa {
+    text-align: center;
+    height: auto;
+}
+#headerInsertMahasiswa h1 {
+    font-family: cursive;
+    color: var(--color-primary);
+}
+#formInsertMahasiswa {
+    margin-left: auto;
+    margin-right: auto;
+    width: 350px;
+    padding-top: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.5);
+    transition: 0.3s;
+    border-radius: 30px;
+}
+#formInsertMahasiswa .group {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+#formInsertMahasiswa .group label {
+    width: 35%;
+    text-align: right;
+    color: var(--color-text-main);
+}
+#formInsertMahasiswa .control {
+    width: 65%;
+}
+#formInsertMahasiswa .control input {
+    width: 50%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+#formInsertMahasiswa input:hover {
+    border: 1px solid lightgreen;
+}
+#formInsertMahasiswa input:focus {
+    outline: none;
+    border: 1px solid var(--color-primary);
+    box-shadow: 0 0 5px rgba(36, 201, 39, 0.7);
+    transition: 0.2s;
+}
+#formInsertMahasiswa .group .rdbutton {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 65%;
+}
+#formInsertMahasiswa .group .rdbutton input:focus{
+    border:none;
+    box-shadow: none;
+    transition: none;
+}
+#submitInsertMahasiswa {
+    width: 150px;
+    margin-left: auto;
+    margin-right: auto;
+}
+#submitInsertMahasiswa button {
+    width: 100%;
+    padding: 8px;
+    background-color: var(--color-primary-dark);
+    border: none;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    font-size: 16px;
+}
+#submitInsertMahasiswa button:hover {
+    box-shadow: var(--shadow-small);
+}
+#indexInsertMahasiswa {
+    margin: 20px auto;
+    width: fit-content;
+}
+#indexInsertMahasiswa a {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #7f8c8d;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+#indexInsertMahasiswa a:hover {
+    background: #636e72;
+    box-shadow: var(--shadow-small);
+}
+/*===============*/
+/*indexDosen*/
+/*===============*/
+#bodyIndexDosen {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-main);
+}
+#indexDosen {
+    text-align: center;
+}
+#headerIndexDosen {
+    text-align: center;
+    margin: 20px;
+}
+#headerIndexDosen h1 {
+    color: var(--color-primary);
+    font-family: cursive;
+}
+#tableIndexDosen {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+#tableIndexDosen table {
+    text-align: center;
+    width: 100%;
+    border-collapse: collapse;
+}
+#tableIndexDosen th {
+    padding: 10px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: 1px solid var(--color-border);
+}
+#tableIndexDosen td {
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-main);
+}
+#tableIndexDosen td a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+#tableIndexDosen .tdDel a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-danger);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+#tableIndexDosen td a:hover {
+    box-shadow: var(--shadow-small);
+}
+#insertIndexDosen a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+#insertIndexDosen a:hover {
+    box-shadow: var(--shadow-small);
+}
+#pageIndexDosen {
+    margin: 20px auto;
+    width: fit-content;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+#pageIndexDosen a {
+    padding: 4px 10px;
+    background: var(--color-bg-muted);
+    color: var(--color-primary);
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid #bdc3c7;
+    transition: 0.2s;
+    font-weight: 500;
+    margin-right: 5px;
+}
+#pageIndexDosen a:hover {
+    box-shadow: var(--shadow-small);
+    font-weight: bold;
+}
+#pageIndexDosen span {
+    margin-right: 5px;
+    font-weight: bold;
+}
+#pageIndexDosen a.disabled {
+    background: #f0f0f0;
+    color: #aaa;
+    border-color: var(--color-border-soft);
+}
+#perPageIndexDosen {
+    margin: 10px auto;
+    width: fit-content;
+    padding: 10px;
+    font-size: 15px;
+}
+#perPageIndexDosen select, #perPageIndexDosen input {
+    padding: 6px 10px;
+    margin-left: 5px;
+    border-radius: 4px;
+    border: 1px solid var(--color-border);
+}
+#perPageIndexDosen select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 4px rgba(36, 201, 39,0.5);
+}
+#perPageIndexDosen input {
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: none;
+    cursor: pointer;
+}
+#perPageIndexDosen input:hover {
+    box-shadow: var(--shadow-small);
+}
+#perPageIndexDosen span {
+    margin-right: 5px;
+    font-weight: bold;
+}
+#insertIndexDosen {
+    width: 100%;
+    max-width: 380px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+}
+/*===============*/
+/*editDosen*/
+/*===============*/
+#bodyEditDosen {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-main);
+}
+#editDosen {
+    text-align: center;
+    height: auto;
+}
+#headerEditDosen h1 {
+    font-family: cursive;
+    color: var(--color-primary);
+}
+#formEditDosen #fotoEditDosen {
+    margin-bottom: 10px;
+}
+#formEditDosen {
+    margin-left: auto;
+    margin-right: auto;
+    width: 350px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.5);
+    transition: 0.3s;
+    border-radius: 30px;
+}
+#formEditDosen .group {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+#formEditDosen .group label {
+    width: 35%;
+    text-align: right;
+    color: var(--color-text-main);
+}
+#formEditDosen .control {
+    width: 65%;
+}
+#formEditDosen .control input {
+    width: 50%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+#formEditDosen input:hover {
+    border: 1px solid lightgreen;
+}
+#formEditDosen input:focus {
+    outline: none;
+    border: 1px solid var(--color-primary);
+    box-shadow: 0 0 5px rgba(36, 201, 39, 0.7);
+    transition: 0.2s;
+}
+#formEditDosen .group .rdbutton {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 65%;
+}
+#submitEditDosen {
+    width: 150px;
+    margin-left: auto;
+    margin-right: auto;
+}
+#submitEditDosen input {
+    width: 100%;
+    padding: 8px;
+    background-color: var(--color-primary-dark);
+    border: none;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    font-size: 16px;
+}
+#submitEditDosen input:hover {
+    box-shadow: var(--shadow-small);
+}
+#indexEditDosen {
+    margin: 20px auto;
+    width: fit-content;
+}
+#indexEditDosen a {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #7f8c8d;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+#indexEditDosen a:hover {
+    background: #636e72;
+    box-shadow: var(--shadow-small);
+}
+/*===============*/
+/*insertDosen*/
+/*===============*/
+#bodyInsertDosen {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-main);
+}
+#insertDosen {
+    text-align: center;
+    height: auto;
+}
+#headerInsertDosen h1 {
+    font-family: cursive;
+    color: var(--color-primary);
+}
+#formInsertDosen {
+    margin-left: auto;
+    margin-right: auto;
+    width: 350px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.5);
+    transition: 0.3s;
+    border-radius: 30px;
+}
+#formInsertDosen .group {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+#formInsertDosen .group label {
+    width: 35%;
+    text-align: right;
+    color: var(--color-text-main);
+}
+#formInsertDosen .control {
+    width: 65%;
+}
+#formInsertDosen .control input {
+    width: 50%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+#formInsertDosen input:hover {
+    border: 1px solid lightgreen;
+}
+#formInsertDosen input:focus {
+    outline: none;
+    border: 1px solid var(--color-primary);
+    box-shadow: 0 0 5px rgba(36, 201, 39, 0.7);
+    transition: 0.2s;
+}
+#formInsertDosen .group .rdbutton {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 65%;
+}
+#submitInsertDosen {
+    width: 150px;
+    margin-left: auto;
+    margin-right: auto;
+}
+#submitInsertDosen input {
+    width: 100%;
+    padding: 8px;
+    background-color: var(--color-primary-dark);
+    border: none;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    font-size: 16px;
+}
+#submitInsertDosen input:hover {
+    box-shadow: var(--shadow-small);
+}
+#indexInsertDosen {
+    margin: 20px auto;
+    width: fit-content;
+}
+#indexInsertDosen a {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #7f8c8d;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+#indexInsertDosen a:hover {
+    background: #636e72;
+    box-shadow: var(--shadow-small);
+}
+/*===============*/
+/*ubahPass*/
+/*===============*/
+#backFromUbahPass {
+    margin: 20px auto;
+    width: fit-content;
+}
+#backFromUbahPass a {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #7f8c8d;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+#backFromUbahPass a:hover {
+    background: #636e72;
+    box-shadow: var(--shadow-small);
+}
+
+/*groupDosen*/
+#bodyGDosen {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-main);
+}
+
+#GDosen {
+    text-align: center;
+}
+
+#headerGDosen {
+    text-align: center;
+    margin: 20px;
+}
+
+#headerGDosen h1 {
+    color: var(--color-primary);
+    font-family: cursive;
+}
+
+#tableGDosen {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#tableGDosen table {
+    text-align: center;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tableGDosen th {
+    padding: 10px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: 1px solid var(--color-border);
+}
+
+#tableGDosen td {
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-main);
+}
+
+#tableGDosen td a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#tableGDosen .tdDel a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-danger);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#tableGDosen td a:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#insertGDosen {
+    margin: 10px auto;
+    width: 20%;
+    margin-bottom: 50px;
+}
+
+#insertGDosen a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#insertGDosen a:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#pageGDosen {
+    margin: 20px auto;
+    width: fit-content;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#pageGDosen a {
+    padding: 4px 10px;
+    background: var(--color-bg-muted);
+    color: var(--color-primary);
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid #bdc3c7;
+    transition: 0.2s;
+    font-weight: 500;
+    margin-right: 5px;
+}
+
+#pageGDosen a:hover {
+    box-shadow: var(--shadow-small);
+    font-weight: bold;
+}
+
+#pageGDosen span {
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+#pageGDosen a.disabled {
+    background: #f0f0f0;
+    color: #aaa;
+    border-color: var(--color-border-soft);
+}
+
+#perPageGDosen {
+    margin: 10px auto;
+    width: fit-content;
+    padding: 10px;
+    font-size: 15px;
+}
+
+#perPageGDosen select, #perPageGDosen input {
+    padding: 6px 10px;
+    margin-left: 5px;
+    border-radius: 4px;
+    border: 1px solid var(--color-border);
+}
+
+#perPageGDosen select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 4px rgba(36, 201, 39,0.5);
+}
+
+#perPageGDosen input {
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: none;
+    cursor: pointer;
+}
+
+#perPageGDosen input:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#perPageGDosen span {
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+/*insertGroupDosen*/
+#bodyInsertGroup {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-main);
+}
+
+#insertGroup {
+    text-align: center;
+    height: auto;
+}
+
+#headerInsertGroup h1 {
+    font-family: cursive;
+    color: var(--color-primary);
+}
+
+#formInsertGroup {
+    margin-left: auto;
+    margin-right: auto;
+    width: 350px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.5);
+    transition: 0.3s;
+    border-radius: 30px;
+}
+
+#formInsertGroup .group {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+#formInsertGroup .group label {
+    width: 25%;
+    text-align: right;
+    color: var(--color-text-main);
+}
+
+#formInsertGroup .control {
+    width: 65%;
+}
+
+#formInsertGroup .control input {
+    width: 60%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+#formInsertGroup .control textarea {
+    width: 60%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+#formInsertGroup .control select {
+    width: 65%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+#formInsertGroup input:hover {
+    border: 1px solid lightgreen;
+}
+
+#formInsertGroup input:focus {
+    outline: none;
+    border: 1px solid var(--color-primary);
+    box-shadow: 0 0 5px rgba(36, 201, 39, 0.7);
+    transition: 0.2s;
+}
+
+#submitInsertGroup {
+    width: 150px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#submitInsertGroup input {
+    width: 100%;
+    padding: 8px;
+    background-color: var(--color-primary-dark);
+    border: none;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#submitInsertGroup input:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#indexInsertGroup {
+    margin: 20px auto;
+    width: fit-content;
+}
+
+#indexInsertGroup a {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #7f8c8d;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+#indexInsertGroup a:hover {
+    background: #636e72;
+    box-shadow: var(--shadow-small);
+}
+
+/*joinGroupDosen*/
+#bodyDosenJoinGroup {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-main);
+}
+
+#dosenJoinGroup, #dosenJoinGroup_ {
+    text-align: center;
+}
+
+#headerDosenJoinGroup {
+    text-align: center;
+    margin: 20px;
+}
+
+#headerDosenJoinGroup h1 {
+    color: var(--color-primary);
+    font-family: cursive;
+}
+
+#tableDosenJoinGroup {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#tableDosenJoinGroup table {
+    text-align: center;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tableDosenJoinGroup th {
+    padding: 10px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: 1px solid var(--color-border);
+}
+
+#tableDosenJoinGroup td {
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-main);
+}
+
+#tableDosenJoinGroup td a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#tableDosenJoinGroup .tdDel a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-danger);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#tableDosenJoinGroup td a:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#indexDosenJoinGroup {
+    margin-left: auto;
+    margin-right: auto;
+    width: 20%;
+    margin-bottom: 50px;
+    margin-top: 50px
+}
+
+#indexDosenJoinGroup a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#indexDosenJoinGroup a:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#pageDosenJoinGroup {
+    margin: 20px auto;
+    width: fit-content;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#pageDosenJoinGroup a {
+    padding: 4px 10px;
+    background: var(--color-bg-muted);
+    color: var(--color-primary);
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid #bdc3c7;
+    transition: 0.2s;
+    font-weight: 500;
+    margin-right: 5px;
+}
+
+#pageDosenJoinGroup a:hover {
+    box-shadow: var(--shadow-small);
+    font-weight: bold;
+}
+
+#pageDosenJoinGroup span {
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+#pageDosenJoinGroup a.disabled {
+    background: #f0f0f0;
+    color: #aaa;
+    border-color: var(--color-border-soft);
+}
+
+#perPageDosenJoinGroup {
+    margin: 10px auto;
+    width: fit-content;
+    padding: 10px;
+    font-size: 15px;
+}
+
+#perPageDosenJoinGroup select, #perPageDosenJoinGroup input {
+    padding: 6px 10px;
+    margin-left: 5px;
+    border-radius: 4px;
+    border: 1px solid var(--color-border);
+}
+
+#perPageDosenJoinGroup select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 4px rgba(36, 201, 39,0.5);
+}
+
+#perPageDosenJoinGroup input {
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: none;
+    cursor: pointer;
+}
+
+#perPageDosenJoinGroup input:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#perPageDosenJoinGroup span {
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+/*daftarGroupJoinGroupDosen*/
+#daftarGroupDosenJoinGroup {
+    text-align: center;
+}
+
+#formCariKodeDosenJoinGroup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#formCariKodeDosenJoinGroup .control {
+    width: fit-content;
+}
+
+#formCariKodeDosenJoinGroup .control input {
+    width: 60%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+#formCariKodeDosenJoinGroup button {
+    width: 100%;
+    padding: 8px;
+    background-color: var(--color-primary-dark);
+    border: none;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#formCariKodeDosenJoinGroup button:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#tableDataDosenJoinGroup {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#tableDataDosenJoinGroup table {
+    text-align: center;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tableDataDosenJoinGroup th {
+    padding: 10px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: 1px solid var(--color-border);
+}
+
+#tableDataDosenJoinGroup td {
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-main);
+}
+
+#daftarGroupDosenJoinGroup {
+    width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    display: none;
+    margin-top: 50px;
+}
+
+#listHasilTipeDosenJoinGroup {
+    margin: 10px auto;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#daftarGroupDosenJoinGroup h2 {
+    color: var(--color-primary);
+    font-family: cursive;
+}
+
+/*===============*/
+/*detilGroup&editEvent*/
+/*===============*/
+#bodyDetilGroup,
+#bodyEditEvent {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-main);
+}
+
+#detilGroup, #editEvent {
+    text-align: center;
+    height: auto;
+}
+
+#headerDetilGroup h1,
+#headerEditEvent h1 {
+    font-family: cursive;
+    color: var(--color-primary);
+}
+
+#formEditDetilGroup,
+#formEditEvent {
+    margin-left: auto;
+    margin-right: auto;
+    width: 350px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.5);
+    transition: 0.3s;
+    border-radius: 30px;
+}
+
+#formEditDetilGroup .group,
+#formEditEvent .group {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+#formEditDetilGroup .group label,
+#formEditEvent .group label {
+    width: 25%;
+    text-align: right;
+    color: var(--color-text-main);
+}
+
+#formEditDetilGroup .control,
+#formEditEvent .control {
+    width: 65%;
+}
+
+#formEditDetilGroup .control input,
+#formEditEvent .control input {
+    width: 60%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+#formEditDetilGroup .control textarea,
+#formEditEvent .control textarea {
+    width: 60%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+#formEditDetilGroup .control select,
+#formEditEvent .control select {
+    width: 65%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+#formEditDetilGroup input:hover,
+#formEditEvent input:hover {
+    border: 1px solid lightgreen;
+}
+
+#formEditDetilGroup input:focus,
+#formEditEvent input:focus {
+    outline: none;
+    border: 1px solid var(--color-primary);
+    box-shadow: 0 0 5px rgba(36, 201, 39, 0.7);
+    transition: 0.2s;
+}
+
+#formEditDetilGroup textarea:hover,
+#formEditEvent textarea:hover {
+    border: 1px solid lightgreen;
+}
+
+#formEditDetilGroup textarea:focus,
+#formEditEvent textarea:focus {
+    outline: none;
+    border: 1px solid var(--color-primary);
+    box-shadow: 0 0 5px rgba(36, 201, 39, 0.7);
+    transition: 0.2s;
+}
+
+#submitEditDetilGroup,
+#submitEditEvent {
+    width: 150px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#submitEditDetilGroup input, button,
+#submitEditEvent input, button {
+    width: 100%;
+    padding: 8px;
+    background-color: var(--color-primary-dark);
+    border: none;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#submitEditDetilGroup input, button:hover,
+#submitEditEvent input, button:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#indexDetilGroup,
+#indexEditEvent {
+    margin-top: 5px;
+    margin: 20px auto;
+    width: fit-content;
+}
+
+#indexDetilGroup a,
+#indexEditEvent a {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #7f8c8d;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+#indexDetilGroup a:hover,
+#indexEditEvent a:hover {
+    background: #636e72;
+    box-shadow: var(--shadow-small);
+}
+/*eventDetilGroup*/
+#eventDetilGroup {
+    text-align: center;
+}
+#headerEventDetilGroup {
+    text-align: center;
+    margin: 20px;
+}
+#headerEventDetilGroup h2 {
+    color: var(--color-primary);
+    font-family: cursive;
+}
+#tableEventDetilGroup {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+#tableEventDetilGroup table {
+    text-align: center;
+    width: 100%;
+    border-collapse: collapse;
+}
+#tableEventDetilGroup th {
+    padding: 10px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: 1px solid var(--color-border);
+}
+
+#tableEventDetilGroup td {
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-main);
+}
+#tableEventDetilGroup td a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+#tableEventDetilGroup .tdDel a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-danger);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+#tableEventDetilGroup td a:hover {
+    box-shadow: var(--shadow-small);
+}
+#insertEventDetilGroup {
+    margin-left: auto;
+    margin-right: auto;
+    width: 20%;
+    margin-bottom: 50px;
+    margin-top: 50px
+}
+#insertEventDetilGroup a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#insertEventDetilGroup a:hover {
+    box-shadow: var(--shadow-small);
+}
+#pageEventDetilGroup {
+    margin: 20px auto;
+    width: fit-content;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+#pageEventDetilGroup a {
+    padding: 4px 10px;
+    background: var(--color-bg-muted);
+    color: var(--color-primary);
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid #bdc3c7;
+    transition: 0.2s;
+    font-weight: 500;
+    margin-right: 5px;
+}
+#pageEventDetilGroup a:hover {
+    box-shadow: var(--shadow-small);
+    font-weight: bold;
+}
+#pageEventDetilGroup span {
+    margin-right: 5px;
+    font-weight: bold;
+}
+#pageEventDetilGroup a.disabled {
+    background: #f0f0f0;
+    color: #aaa;
+    border-color: var(--color-border-soft);
+}
+#perPageEventDetilGroup {
+    margin: 10px auto;
+    width: fit-content;
+    padding: 10px;
+    font-size: 15px;
+}
+#perPageEventDetilGroup select, #perPageEventDetilGroup input {
+    padding: 6px 10px;
+    margin-left: 5px;
+    border-radius: 4px;
+    border: 1px solid var(--color-border);
+}
+#perPageEventDetilGroup select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 4px rgba(36, 201, 39,0.5);
+}
+#perPageEventDetilGroup input {
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: none;
+    cursor: pointer;
+}
+#perPageEventDetilGroup input:hover {
+    box-shadow: var(--shadow-small);
+}
+#perPageEventDetilGroup span {
+    margin-right: 5px;
+    font-weight: bold;
+}
+/*insertEvent*/
+#bodyInsertEvent {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-main);
+}
+
+#insertEvent {
+    text-align: center;
+    height: auto;
+}
+
+#headerInsertEvent h1 {
+    font-family: cursive;
+    color: var(--color-primary);
+}
+
+#formInsertEvent {
+    margin-left: auto;
+    margin-right: auto;
+    width: 350px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.5);
+    transition: 0.3s;
+    border-radius: 30px;
+}
+
+#formInsertEvent .group {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+#formInsertEvent .group label {
+    width: 25%;
+    text-align: right;
+    color: var(--color-text-main);
+}
+
+#formInsertEvent .control {
+    width: 65%;
+}
+
+#formInsertEvent .control input {
+    width: 60%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+#formInsertEvent .control textarea {
+    width: 60%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+#formInsertEvent textarea:hover {
+    border: 1px solid lightgreen;
+}
+
+#formInsertEvent textarea:focus {
+    outline: none;
+    border: 1px solid var(--color-primary);
+    box-shadow: 0 0 5px rgba(36, 201, 39, 0.7);
+    transition: 0.2s;
+}
+
+#formInsertEvent .control select {
+    width: 65%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+#formInsertEvent input:hover {
+    border: 1px solid lightgreen;
+}
+
+#formInsertEvent input:focus {
+    outline: none;
+    border: 1px solid var(--color-primary);
+    box-shadow: 0 0 5px rgba(36, 201, 39, 0.7);
+    transition: 0.2s;
+}
+
+#submitInsertEvent {
+    width: 150px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#submitInsertEvent input {
+    width: 100%;
+    padding: 8px;
+    background-color: var(--color-primary-dark);
+    border: none;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#submitInsertEvent input:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#indexDetilGroup {
+    margin: 20px auto;
+    width: fit-content;
+}
+
+#indexDetilGroup a {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #7f8c8d;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+#indexDetilGroup a:hover {
+    background: #636e72;
+    box-shadow: var(--shadow-small);
+}
+
+/*listMember*/
+#bodyListMember {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-main);
+}
+
+#listMember {
+    text-align: center;
+}
+
+#headerListMember {
+    text-align: center;
+    margin: 20px;
+}
+
+#headerListMember h1 {
+    color: var(--color-primary);
+    font-family: cursive;
+}
+
+#tableListMember {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#tableListMember table {
+    text-align: center;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tableListMember th {
+    padding: 10px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: 1px solid var(--color-border);
+}
+
+#tableListMember td {
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-main);
+}
+
+#tableListMember td a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#tableListMember .tdDel a {
+    background: var(--color-danger);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#tableListMember td a:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#insertListMember {
+    margin-left: auto;
+    margin-right: auto;
+    width: 20%;
+    margin-bottom: 50px;
+    margin-top: 50px
+}
+
+#insertListMember a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#insertListMember a:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#pageListMember {
+    margin: 20px auto;
+    width: fit-content;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#pageListMember a {
+    padding: 4px 10px;
+    background: var(--color-bg-muted);
+    color: var(--color-primary);
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid #bdc3c7;
+    transition: 0.2s;
+    font-weight: 500;
+    margin-right: 5px;
+}
+
+#pageListMember a:hover {
+    box-shadow: var(--shadow-small);
+    font-weight: bold;
+}
+
+#pageListMember span {
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+#pageListMember a.disabled {
+    background: #f0f0f0;
+    color: #aaa;
+    border-color: var(--color-border-soft);
+}
+
+#perPageListMember {
+    margin: 10px auto;
+    width: fit-content;
+    padding: 10px;
+    font-size: 15px;
+}
+
+#perPageListMember select, #perPageListMember input {
+    padding: 6px 10px;
+    margin-left: 5px;
+    border-radius: 4px;
+    border: 1px solid var(--color-border);
+}
+
+#perPageListMember select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 4px rgba(36, 201, 39,0.5);
+}
+
+#perPageListMember input {
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: none;
+    cursor: pointer;
+}
+
+#perPageListMember input:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#perPageListMember span {
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+/*daftarGroupJoinGroupDosen*/
+#daftarAkun {
+    text-align: center;
+    display: none;
+}
+
+#daftarAkun h2 {
+    color: var(--color-primary);
+    font-family: cursive;
+}
+
+#tableData {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#tableData table {
+    text-align: center;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tableData th {
+    padding: 10px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: 1px solid var(--color-border);
+}
+
+#tableData td {
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-main);
+}
+
+#tableData td a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+#tableData td a:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#listHasilTipe {
+    margin: 10px auto;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#daftarAkun {
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    display: none;
+    margin-top: 50px;
+}
+
+#daftarAkun h3 {
+    color: var(--color-primary);
+    font-family: cursive;
+}
+
+#headerDaftarAkun h4{
+    color: var(--color-primary);
+    font-family: cursive;
+}
+#formPilihTipeDanKey{
+    margin-bottom: 20px;
+    margin-top: 20px;
+    display: none;
+}
+
+#formPilihTipeDanKey select, #formPilihTipeDanKey input {
+    padding: 6px 10px;
+    margin-left: 5px;
+    border-radius: 4px;
+    border: 1px solid var(--color-border);
+}
+
+#formPilihTipeDanKey select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 4px rgba(36, 201, 39,0.5);
+}
+
+#formPilihTipeDanKey input:focus {
+    outline: none;
+    border: 1px solid var(--color-primary);
+    box-shadow: 0 0 5px rgba(36, 201, 39, 0.7);
+    transition: 0.2s;
+}
+
+#formPilihTipeDanKey input:hover {
+    box-shadow: 0 0 4px rgba(36, 201, 39,0.5);
+}
+
+/*groupMahasiswa*/
+#bodyGMahasiswa {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-main);
+}
+
+#mahasiswaJoinGroup, #mahasiswaJoinGroup_ {
+    text-align: center;
+}
+
+#headerMahasiswaJoinGroup {
+    text-align: center;
+    margin: 20px;
+}
+
+#headerMahasiswaJoinGroup h1 {
+    color: var(--color-primary);
+    font-family: cursive;
+}
+
+#tableMahasiswaJoinGroup {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#tableMahasiswaJoinGroup table {
+    text-align: center;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tableMahasiswaJoinGroup th {
+    padding: 10px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: 1px solid var(--color-border);
+}
+
+#tableMahasiswaJoinGroup td {
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-main);
+}
+
+#tableMahasiswaJoinGroup td a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#tableMahasiswaJoinGroup .tdDel a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-danger);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#tableMahasiswaJoinGroup td a:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#indexMahasiswaJoinGroup {
+    margin-left: auto;
+    margin-right: auto;
+    width: 20%;
+    margin-bottom: 50px;
+    margin-top: 50px
+}
+
+#indexMahasiswaJoinGroup a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#indexMahasiswaJoinGroup a:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#pageMahasiswaJoinGroup {
+    margin: 20px auto;
+    width: fit-content;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#pageMahasiswaJoinGroup a {
+    padding: 4px 10px;
+    background: var(--color-bg-muted);
+    color: var(--color-primary);
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid #bdc3c7;
+    transition: 0.2s;
+    font-weight: 500;
+    margin-right: 5px;
+}
+
+#pageMahasiswaJoinGroup a:hover {
+    box-shadow: var(--shadow-small);
+    font-weight: bold;
+}
+
+#pageMahasiswaJoinGroup span {
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+#pageMahasiswaJoinGroup a.disabled {
+    background: #f0f0f0;
+    color: #aaa;
+    border-color: var(--color-border-soft);
+}
+
+#perPageMahasiswaJoinGroup {
+    margin: 10px auto;
+    width: fit-content;
+    padding: 10px;
+    font-size: 15px;
+}
+
+#perPageMahasiswaJoinGroup select, #perPageMahasiswaJoinGroup input {
+    padding: 6px 10px;
+    margin-left: 5px;
+    border-radius: 4px;
+    border: 1px solid var(--color-border);
+}
+
+#perPageMahasiswaJoinGroup select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 4px rgba(36, 201, 39,0.5);
+}
+
+#perPageMahasiswaJoinGroup input {
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: none;
+    cursor: pointer;
+}
+
+#perPageMahasiswaJoinGroup input:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#perPageMahasiswaJoinGroup span {
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+/*daftarGroupJoinGroupMahasiswa*/
+#daftarGroupMahasiswaJoinGroup {
+    text-align: center;
+}
+
+#formCariKodeMahasiswaJoinGroup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#formCariKodeMahasiswaJoinGroup .control {
+    width: fit-content;
+}
+
+#formCariKodeMahasiswaJoinGroup .control input {
+    width: 60%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+#formCariKodeMahasiswaJoinGroup button {
+    width: 100%;
+    padding: 8px;
+    background-color: var(--color-primary-dark);
+    border: none;
+    color: var(--color-bg-main);
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#formCariKodeMahasiswaJoinGroup button:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#tableDataMahasiswaJoinGroup {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#tableDataMahasiswaJoinGroup table {
+    text-align: center;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tableDataMahasiswaJoinGroup th {
+    padding: 10px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: 1px solid var(--color-border);
+}
+
+#tableDataMahasiswaJoinGroup td {
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-main);
+}
+
+#daftarGroupMahasiswaJoinGroup {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    display: none;
+    margin-top: 50px;
+}
+
+#listHasilTipeMahasiswaJoinGroup {
+    margin: 10px auto;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#daftarGroupMahasiswaJoinGroup h2 {
+    color: var(--color-primary);
+    font-family: cursive;
+}
+
+/*listThread*/
+#bodyListThread {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-main);
+}
+
+#listThread {
+    text-align: center;
+}
+
+#headerListThread {
+    text-align: center;
+    margin: 20px;
+}
+
+#headerListThread h1 {
+    color: var(--color-primary);
+    font-family: cursive;
+}
+
+#tableListThread {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#tableListThread table {
+    text-align: center;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tableListThread th {
+    padding: 10px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: 1px solid var(--color-border);
+}
+
+#tableListThread td {
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-main);
+}
+
+#tableListThread td a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#tableListThread .tdStatus button {
+    width: 100px;
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#tableListThread td a:hover,#tableListThread td button:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#tableListThread td .disabled {
+    background: #f0f0f0;
+    color: #aaa;
+    border-color: black;
+}
+
+#insertListThread {
+    margin-left: auto;
+    margin-right: auto;
+    width: 20%;
+    margin-bottom: 50px;
+    margin-top: 50px
+}
+
+#insertListThread a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#insertListThread a:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#pageListThread {
+    margin: 20px auto;
+    width: fit-content;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#pageListThread a {
+    padding: 4px 10px;
+    background: var(--color-bg-muted);
+    color: var(--color-primary);
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid #bdc3c7;
+    transition: 0.2s;
+    font-weight: 500;
+    margin-right: 5px;
+}
+
+#pageListThread a:hover {
+    box-shadow: var(--shadow-small);
+    font-weight: bold;
+}
+
+#pageListThread span {
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+#pageListThread a.disabled {
+    background: #f0f0f0;
+    color: #aaa;
+    border-color: var(--color-border-soft);
+}
+
+#perPageListThread {
+    margin: 10px auto;
+    width: fit-content;
+    padding: 10px;
+    font-size: 15px;
+}
+
+#perPageListThread select, #perPageListThread input {
+    padding: 6px 10px;
+    margin-left: 5px;
+    border-radius: 4px;
+    border: 1px solid var(--color-border);
+}
+
+#perPageListThread select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 4px rgba(36, 201, 39,0.5);
+}
+
+#perPageListThread input {
+    background: var(--color-primary);
+    color: var(--color-bg-main);
+    border: none;
+    cursor: pointer;
+}
+
+#perPageListThread input:hover {
+    box-shadow: var(--shadow-small);
+}
+
+#perPageListThread span {
+    margin-right: 5px;
+    font-weight: bold;
+}
+/*pageChat*/
+#bodyPageChat {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-bg-main);
+}
+
+#pageChat {
+    text-align: center;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 500px;
+    width: 370px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.5);
+    transition: 0.3s;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+#pageChat:hover {
+    box-shadow: 0 9px 12px 0 rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+#formPageChat {
+    flex: 1;
+    height: auto; 
+    width: 97.5%;
+    background: var(--color-primary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 25px;
+    padding: 10px;
+    overflow: hidden;
+}
+.chatInput{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.chatInput input {
+    width: 90%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.chatInput input:hover {
+    border: 1px solid lightgreen;
+}
+
+.chatInput input:focus {
+    outline: none;
+    border: 1px solid var(--color-primary);
+    box-shadow: 0 0 5px rgba(36, 201, 39, 0.7);
+    transition: 0.2s;
+}
+
+.chatMessages{
+    width: 90%;
+    flex: 1;
+    overflow-y: auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 10px;
+    scrollbar-width: none;
+}
+
+.chatHeader{
+    width: 90%;
+    height: 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: var(--color-bg-main);
+    border-radius: 10px;
+}
+
+.chatHeader h1 {
+    font-family: cursive;
+    color: var(--color-primary);
+    margin-top: 0px;
+    font-size: 30px;
+    margin-bottom: 0px;
+}
+
+.chatHeader,
+.chatInput {
+    flex-shrink: 0;
+}
+
+.message {
+    display: flex;
+    flex-direction: column;
+    max-width: 70%;
+    margin-bottom: 10px;
+}
+
+.message .bubble {
+    display: inline-block;
+    padding: 10px 14px;
+    border-radius: 14px;
+    font-size: 17px;
+}
+
+.message .nameUser {
+    font-size: 14px;
+    color: var(--color-bg-main);
+    margin-bottom: 3px;
+}
+
+.message.user .bubble {
+    background: var(--color-primary-dark);
+    color: var(--color-bg-main);
+}
+.message.user {
+    align-self: flex-end;
+    align-items: flex-end;
+    text-align: right;
+}
+.message.other .bubble {
+    background: var(--color-bg-main);
+    color: var(--color-chat-other);
+}
+.message.other {
+    align-self: flex-start;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.time {
+    font-size: 10px;
+    opacity: 0.7;
+    margin-top: 4px;
+    text-align: right;
+}
+/*===============*/
+/*@media*/
+/*===============*/
+@media(min-width: 860px){
+    #login, #ubahPass {
+        text-align: center;
+        height: auto;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        height: 500px;
+        width: 800px;
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.5);
+        transition: 0.3s;
+        border-radius: 30px;
+        gap: 10px;
+    }
+    #headerBlankSpaceLogin h1,
+    #headerBlankSpaceUbahPass h1 {
+        display: block;
+        font-family: cursive;
+        color: var(--color-bg-main);
+        margin-top: 0px;
+        font-size: 40px;
+    }
+    #blankSpaceLogin, 
+    #blankSpaceUbahPass {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        height: 400px;
+        width: 350px;
+        padding: 10px;
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.5);
+        transition: 0.3s;
+        background-color: var(--color-primary);
+        border-radius: 30px;
+    }
+    #blankSpaceLogin:hover,
+    #blankSpaceUbahPass:hover {
+        box-shadow: 0 9px 12px 0 rgba(0,0,0,0.5);
+        transition: 0.3s;
+    }
+    #formLogin,#formUbahPass {
+        height: 300px;
+        width: 250px;
+        margin-left: 50px;
+    }
+    #insertIndexMahasiswa {
+        width: 20%;
+        margin: 20px auto;
+    }
+    #insertIndexDosen {
+        width: 20%;
+        margin: 20px auto;
+    }
+    .hamburger {
+        display: none;
+    }
+    .menu {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 0;
+    }
+    .navbar:hover .menu {
+        display: flex;
+    }
+    .navbar {
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+    }
+    .li-navbar {
+        width: auto;
+    }
+    .a-navbar {
+        padding: 8px 16px;
+        font-size: 20px;
+    }
+    .mobile-cards {
+        display: none;
+    }
+    
+    .desktop-table {
+        display: block;
+    }
+    .btn-insert {
+        display: inline-block;
+        padding: 12px 25px;
+        background: var(--color-primary);
+        color: var(--color-bg-main);
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 600;
+    }
+    #formEditMahasiswa, 
+    #formEditDosen, 
+    #formInsertMahasiswa, 
+    #formInsertDosen,
+    #formEditDetilGroup,
+    #formInsertGroup,
+    #formInsertEvent {
+        margin-left: auto;
+        margin-right: auto;
+        width: 450px;
+        padding-top: 20px;
+        text-align: center;
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.5);
+        transition: 0.3s;
+        border-radius: 30px;
+    }
+    #formEditMahasiswa .control input,
+    #formEditDosen .control input,
+    #formInsertMahasiswa .control input,
+    #formInsertDosen .control input,
+    #formInsertGroup .control input,
+    #formInsertEvent .control input {
+        width: 65%;
+        padding: 8px;
+        border: 1px solid #aaa;
+        border-radius: 6px;
+        transition: 0.2s;
+    }
+    #daftarGroupMahasiswaJoinGroup {
+        width: 50%;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 50px;
+    }
+    #pageChat {
+        text-align: center;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 700px;
+        width: 600px;
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.5);
+        transition: 0.3s;
+        border-radius: 30px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-bg-main: #000000;
+        --color-bg-card: #111111;
+        --color-bg-soft: #1a1a1a;
+        --color-bg-muted: #222222;
+
+        --color-text-main: #ffffff;
+        --color-text-soft: #cfcfcf;
+
+        --color-border: #ffffff;
+        --color-border-soft: #444444;
+
+        --color-chat-other : rgb(255,255,255);
+
+        --shadow-small: 0 3px 5px rgba(255,255,255,0.15);
+        --shadow-medium: 0 4px 8px rgba(255,255,255,0.2);
+        --shadow-large: 0 9px 12px rgba(255,255,255,0.25);
+    }
+}
